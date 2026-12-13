@@ -1,0 +1,1 @@
+Hardcoding "Hello, world!" would make that exclamation mark mine, so I wrote 400 lines of config until it was yours.
